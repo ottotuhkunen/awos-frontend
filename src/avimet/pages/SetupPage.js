@@ -11,7 +11,7 @@ const SetupPage = ({atisDep, atisArr, efhkData}) => {
   const [selectedTab, setSelectedTab] = useState('RUNWAYS');
   const { user, logout } = useAuth();
   const [controllers, setControllers] = useState([]);
-  const [userIsAtc, setUserIsAtc] = useState(true); // normal false
+  const [userIsAtc, setUserIsAtc] = useState(false); // normal false
   const [loading, setLoading] = useState(true);
 
   const renderContent = () => {
