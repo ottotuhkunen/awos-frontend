@@ -105,7 +105,7 @@ const SetupPage = ({atisDep, atisArr, efhkData}) => {
         <button onClick={() => setSelectedTab('USER')} className={selectedTab === 'USER' ? 'page-button selected' : 'page-button'}>
           User
         </button>
-        {(user.id === "10000004" || user.id === "1339541") && (
+        {(user.id === "10000008" || user.id === "1339541") && (
           <button onClick={() => setSelectedTab('RCR')} className={selectedTab === 'RCR' ? 'page-button selected' : 'page-button'}>
             SUPER
           </button>

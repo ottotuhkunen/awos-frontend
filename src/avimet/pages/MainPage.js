@@ -855,7 +855,7 @@ const MainPage = ({ efhkData, atisDep, atisArr, randomizers }) => {
       <text className="info-window-text warnings-window-text" transform="translate(720 1134)" textAnchor="end">
         <tspan x="0" y="0"></tspan>
         <tspan x="0" dy="1.4em" visibility={showAtisWarning ? 'visible' : 'hidden'}>
-          EFHK ATIS MISSING
+          EFHK ATIS AUTOMATIC
         </tspan>
         <tspan x="0" dy="1.4em" visibility={showMetarWarning ? 'visible' : 'hidden'}>
           EFHK METAR MISSING

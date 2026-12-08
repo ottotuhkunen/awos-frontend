@@ -150,8 +150,8 @@ const Report1 = ({rwy1, rwy2, efhkRcr, isClosed}) => {
         <div className="snowtam-border-div">
           <h1>EFHK {rwy1}</h1>
           <div className='rwy-report-text-table'>
-            <p>ASSESSED</p> <p>//.//.2025</p> <p>//:// UTC</p>
-            <p>REPORTED</p> <p>//.//.2025</p> <p>//:// UTC</p>
+            <p>ASSESSED</p> <p>//.//.2026</p> <p>//:// UTC</p>
+            <p>REPORTED</p> <p>//.//.2026</p> <p>//:// UTC</p>
             <p>VALID</p> <p>NIL</p> <p>NIL</p>
           </div>
         </div>

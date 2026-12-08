@@ -8,8 +8,14 @@ const TopMenu = ({efhkData, atisDep, atisArr, onOpenAtis}) => {
         () => localStorage.getItem('theme') === 'dark'
     );
 
-    const atisDepId = useMemo(() => atisDep?.atisLetter || '', [atisDep]);
-    const atisArrId = useMemo(() => atisArr?.atisLetter || '', [atisArr]);
+    const atisDepId = useMemo(
+        () => atisDep?.atisLetter || efhkData?.atisLetterDep || '',
+        [atisDep, efhkData]
+    );
+    const atisArrId = useMemo(
+        () => atisArr?.atisLetter || efhkData?.atisLetterArr || '',
+        [atisArr, efhkData]
+    );
 
     useEffect(() => {
         const root = document.documentElement;

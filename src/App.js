@@ -171,7 +171,7 @@ const AvimetLayout = ({metarTaf}) => {
       <div className="app__content">
         <LeftMenu onSelect={setSelectedMenuIndex} selectedIndex={selectedMenuIndex}  onCloseAtis={handleCloseAtis} efhkData={efhkData}/>
         <main className="main-content">{renderContent()}</main>
-        {atisOpen && <AtisWindow type={atisType} onClose={handleCloseAtis} atisText="ATIS NIL" />}
+        {atisOpen && <AtisWindow type={atisType} onClose={handleCloseAtis} atisDep={atisDep} atisArr={atisArr} efhkData={efhkData} />}
       </div>
       <Metar metar={efhkData.metar} />
     </>
